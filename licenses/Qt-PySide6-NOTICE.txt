@@ -1,0 +1,24 @@
+Qt / PySide6 / Shiboken notice
+================================
+
+Voice Studio uses PySide6 6.12.0 and Shiboken6 6.12.0 (QtCore, QtGui, QtWidgets,
+QtMultimedia) under the GNU Lesser General Public License, version 3
+(LGPL-3.0). Qt is also available under a commercial license from The Qt
+Company; Voice Studio is not distributed under a commercial Qt license.
+
+Copyright (C) The Qt Company Ltd. and other Qt contributors.
+Project pages: https://www.qt.io/ , https://doc.qt.io/qtforpython-6/
+Source code: https://code.qt.io/ , https://github.com/qtproject
+
+The full text of LGPL-3.0 is provided in licenses/LGPL-3.0.txt.
+Additional notices are available at https://www.qt.io/licensing/open-source-lgpl-obligations
+
+Relinking
+---------
+In the binary distribution (the "App" folder) Qt/PySide6/Shiboken6 libraries are
+shipped as separate, dynamically loaded libraries and extension modules
+(PySide6/*.dll, PySide6/*.pyd, shiboken6/*.dll). They are not statically linked
+into VoiceStudio.exe. You may replace these files with compatible versions of
+the same libraries, including modified versions, to obtain a work that uses a
+modified Qt. The source code of Voice Studio itself is available in this
+repository under GPL-3.0-or-later.

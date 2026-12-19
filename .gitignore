@@ -1,0 +1,57 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.egg-info/
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+.venv/
+venv/
+
+# Build outputs
+build/
+dist/
+App/
+*.building.*
+
+# Runtime data (created at first run; may contain private text and audio)
+data/*
+!data/.gitkeep
+audio/*
+!audio/.gitkeep
+data/cache/
+data/logs/
+data/previews/
+
+# Downloaded voice models (not part of the repository, see THIRD_PARTY_NOTICES.md)
+models/*.onnx
+models/*.onnx.json
+models/*.part
+!models/MODEL_CARD
+
+# Locally imported custom engines and generated presets/scratch files
+engines/custom.*.json
+engines/*.json.tmp
+*.tmp
+*.part
+
+# Test artifacts and local reports (may contain machine paths/usernames)
+tests/*-audio/
+tests/cancelled-audio/
+tests/*-report.json
+tests/*.png
+tests/*.log
+tests/UI-input.txt
+tests/UI-output.txt
+tests/UI-preset.json
+tests/adapter_stub.py
+
+# Local shortcuts and OS files
+*.lnk
+Thumbs.db
+desktop.ini
+.DS_Store
+.idea/
+.vscode/
+.env

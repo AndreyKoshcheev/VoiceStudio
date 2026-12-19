@@ -1,0 +1,64 @@
+{
+  "schema_version": 1,
+  "name": "Дмитрий · сравнить темп",
+  "provider": "edge_tts",
+  "preview_text": "Я хочу еще этих мягких французских булок.",
+  "parameters": {
+    "voice": "ru-RU-DmitryNeural",
+    "rate": "-23%",
+    "volume": "+0%",
+    "pitch": "+0Hz"
+  },
+  "postprocess": {
+    "normalize_loudness": false,
+    "shorten_long_pauses": true
+  },
+  "export": {
+    "format": "mp3",
+    "bitrate_kbps": 96
+  },
+  "variants": [
+    {
+      "schema_version": 1,
+      "name": "Дмитрий · обычный",
+      "provider": "edge_tts",
+      "preview_text": "Я хочу еще этих мягких французских булок.",
+      "parameters": {
+        "voice": "ru-RU-DmitryNeural",
+        "rate": "+0%",
+        "volume": "+0%",
+        "pitch": "+0Hz"
+      },
+      "postprocess": {
+        "normalize_loudness": false,
+        "shorten_long_pauses": true
+      },
+      "export": {
+        "format": "mp3",
+        "bitrate_kbps": 96
+      },
+      "variants": []
+    },
+    {
+      "schema_version": 1,
+      "name": "Дмитрий · спокойный",
+      "provider": "edge_tts",
+      "preview_text": "Я хочу еще этих мягких французских булок.",
+      "parameters": {
+        "voice": "ru-RU-DmitryNeural",
+        "rate": "-23%",
+        "volume": "+0%",
+        "pitch": "+0Hz"
+      },
+      "postprocess": {
+        "normalize_loudness": false,
+        "shorten_long_pauses": true
+      },
+      "export": {
+        "format": "mp3",
+        "bitrate_kbps": 96
+      },
+      "variants": []
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+FFmpeg notice
+=============
+
+The prebuilt Windows executable
+App/_internal/imageio_ffmpeg/binaries/ffmpeg-win-x86_64-v7.1.exe
+is bundled by imageio-ffmpeg 0.6.0 (BSD-2-Clause wrapper, see
+licenses/imageio-ffmpeg-LICENSE.txt).
+
+It is FFmpeg 7.1 "essentials build" (gyan.dev), built with
+--enable-gpl --enable-version3 and distributed under the GNU General Public
+License version 3 (GPL-3.0).
+
+Sources:
+  https://ffmpeg.org/download.html
+  https://github.com/GyanD/codexffmpeg
+  https://github.com/imageio/imageio-ffmpeg
+
+The full text of GPL-3.0 is provided in licenses/GPL-3.0.txt.

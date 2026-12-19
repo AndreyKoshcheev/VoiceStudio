@@ -1,0 +1,22 @@
+{
+  "schema_version": 1,
+  "name": "Руслан · локальный",
+  "provider": "piper",
+  "preview_text": "Я хочу еще этих мягких французских булок.",
+  "parameters": {
+    "model_path": "models/ru_RU-ruslan-medium.onnx",
+    "length_scale": 1.3,
+    "noise_scale": 0.85,
+    "noise_w_scale": 0.85,
+    "volume": "+0%"
+  },
+  "postprocess": {
+    "normalize_loudness": false,
+    "shorten_long_pauses": true
+  },
+  "export": {
+    "format": "mp3",
+    "bitrate_kbps": 96
+  },
+  "variants": []
+}

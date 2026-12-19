@@ -1,0 +1,8 @@
+{
+  "schema_version": 1,
+  "id": "custom.my_engine",
+  "name": "Мой локальный движок",
+  "executable": "D:\\MyEngine\\tts.exe",
+  "arguments": ["--input", "{input}", "--output", "{output}", "--voice", "{voice}"],
+  "model_path": ""
+}

@@ -1,0 +1,2 @@
+# Runtime data (state, cache, logs, downloaded helpers) is created here at first run.
+# This directory is intentionally ignored by git except for this placeholder.
